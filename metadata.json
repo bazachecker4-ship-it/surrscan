@@ -1,0 +1,6 @@
+{
+  "name": "РадиоСпектр — BLE / NFC / Wi-Fi Агент",
+  "description": "Агент поиска, подключения, изучения и декодирования Bluetooth LE, NFC и Wi-Fi устройств в радиусе действия.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
